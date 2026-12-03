@@ -13,6 +13,18 @@ Home Assistant.
 > This is a community project. It is not made or endorsed by the Folding@home
 > consortium. The icon is original artwork, not the Folding@home logo.
 
+## Quick start
+
+1. **Prepare the client:** let the v8 client accept connections from Home
+   Assistant (`config.xml`) and allow TCP port 7396 in the firewall. See
+   [Preparing the Folding@home client](docs/client-setup.md).
+2. **Install** the integration via the Marketplace or HACS
+   ([Installation](#installation)).
+3. **Add** it under *Settings → Devices & services* with the IP address of the
+   folding computer ([Configuration](#configuration)).
+4. Optional: paste the [example dashboard](#example-dashboard) and replace
+   `folding_pc` with your machine's entity ID prefix.
+
 ![Example dashboard](docs/images/dashboard.png)
 
 ## Features
